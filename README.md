@@ -1,2 +1,5 @@
-# Projeto-Automa-o-WhatsApp
-Automação do envio de mensagens no WhatsApp utilizando Python
+# Projeto Automação WhatsApp
+
+Projeto em Python para automatização de mensagens no WhatsApp utilizando pyautogui.
+
+Autor: Thiago Cavalcante Brandão
